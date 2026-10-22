@@ -1,6 +1,6 @@
-# ImageJAI Console
+# ImageJ-AI Console
 
-ImageJAI Console is a standalone terminal interface for the ImageJAI Fiji
+ImageJ-AI Console is a standalone terminal interface for the ImageJ-AI Fiji
 plugin. It can be launched from any directory and keeps the session list on
 the left, chat in the centre, and live Fiji state and events on the right.
 
@@ -12,7 +12,7 @@ apply the changes, and restart Fiji. This update site distributes the plugin
 and its bundled console together.
 
 Recommended: in Fiji, open **AI Assistant > Settings > Models & Agents**, find
-**ImageJAI Console**, and click **Install**. This downloads the declared
+**ImageJ-AI Console**, and click **Install**. This downloads the declared
 dependencies into a private, versioned environment and registers `imagejai`
 for the current user only. The same row can launch, repair, update, or
 uninstall it. Uninstalling the console keeps provider credentials and chat
@@ -22,7 +22,7 @@ folder. First-time setup needs internet access but not administrator access;
 an interrupted download can be retried with **Install** or **Repair / update**.
 This setup does not sign in to a model provider.
 
-For development from an ImageJAI source checkout:
+For development from an ImageJ-AI source checkout:
 
 ```powershell
 python -m pip install -e .
@@ -41,7 +41,7 @@ imagejai login claude           official Claude subscription login
 imagejai status                 check the workspace, Fiji, and provider
 imagejai use --doctor           diagnose the built-in ImageJ Use connection
 imagejai harness doctor         diagnose the sandboxed physical test harness
-imagejai --session SESSION_ID    reopen a saved ImageJAI chat
+imagejai --session SESSION_ID    reopen a saved ImageJ-AI chat
 imagejai --port 8000            use a non-default Fiji TCP port
 imagejai --fiji DIR             choose and save a Fiji installation
 imagejai --effort high           choose reasoning effort for the selected model
@@ -62,9 +62,9 @@ drive or terminate the working Fiji installation.
 There are three supported routes:
 
 1. ChatGPT or Claude subscriptions use the provider's official command-line
-   client. ImageJAI runs `codex login` or `claude auth login`, then reuses that
+   client. ImageJ-AI runs `codex login` or `claude auth login`, then reuses that
    client's authenticated session. Browser tokens are never copied by
-   ImageJAI.
+   ImageJ-AI.
 2. Cloud API providers accept an API key in the provider picker. On Windows,
    the Fiji plugin and terminal share `~/.imagej-ai/secrets/<provider>.cred`;
    its contents are encrypted for the current Windows user with the Data
@@ -103,7 +103,7 @@ pickers; keys remain in the protected credential store. Cancel discards edits.
 The console saves its own choices atomically in `~/.imagej-ai/console.json`.
 
 The console startup request needs a Fiji installation with the current
-ImageJAI plugin. Older installed JARs do not watch for the request.
+ImageJ-AI plugin. Older installed JARs do not watch for the request.
 If another Fiji owns the chosen TCP port, the console reports the conflict;
 start it with `--port` to use a different port for the selected installation.
 
@@ -414,7 +414,7 @@ Billing, login and rate-limit failures offer Choose model, Choose free, Open acc
 ```text
 terminal UI
   -> wrapped agent action message (any console provider)
-  -> shared ImageJAI Fiji tool executor
+  -> shared ImageJ-AI Fiji tool executor
   -> selected authenticated TCP server :7746
   -> result returned to the same model/agent conversation
 ```

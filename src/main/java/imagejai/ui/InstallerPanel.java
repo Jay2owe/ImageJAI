@@ -128,7 +128,7 @@ public class InstallerPanel extends JPanel {
     private int addConsoleRow(JPanel rows, GridBagConstraints c, int row) {
         c.gridy = row;
         c.gridx = 0;
-        rows.add(new JLabel("ImageJAI Console"), c);
+        rows.add(new JLabel("ImageJ-AI Console"), c);
         c.gridx = 1;
         JLabel status = new JLabel("checking...");
         status.setToolTipText("Standalone imagejai command; Python is downloaded privately if needed");
@@ -312,7 +312,7 @@ public class InstallerPanel extends JPanel {
                     }
                 });
             }
-        }, "ImageJAI console status").start();
+        }, "ImageJ-AI console status").start();
     }
 
     private void updateConsoleButtons(ConsoleBootstrap.Inspection inspection) {
@@ -331,11 +331,11 @@ public class InstallerPanel extends JPanel {
     private void installConsole(final boolean repair) {
         ConsoleBootstrap.Plan plan = consoleBootstrap.plan();
         int choice = JOptionPane.showConfirmDialog(this,
-                plan.describe(), repair ? "Repair or update ImageJAI Console"
-                        : "Install ImageJAI Console",
+                plan.describe(), repair ? "Repair or update ImageJ-AI Console"
+                        : "Install ImageJ-AI Console",
                 JOptionPane.YES_NO_OPTION, JOptionPane.WARNING_MESSAGE);
         if (choice != JOptionPane.YES_OPTION) return;
-        runConsoleTask(repair ? "ImageJAI Console repair" : "ImageJAI Console installation",
+        runConsoleTask(repair ? "ImageJ-AI Console repair" : "ImageJ-AI Console installation",
                 new ConsoleTask() {
                     @Override public void run(ConsoleBootstrap.LogSink log) throws Exception {
                         if (repair) consoleBootstrap.repair(log);
@@ -349,7 +349,7 @@ public class InstallerPanel extends JPanel {
             consoleBootstrap.launch();
         } catch (IOException failure) {
             JOptionPane.showMessageDialog(this, failure.getMessage(),
-                    "Could not launch ImageJAI Console", JOptionPane.ERROR_MESSAGE);
+                    "Could not launch ImageJ-AI Console", JOptionPane.ERROR_MESSAGE);
             refreshConsoleStatus();
         }
     }
@@ -358,10 +358,10 @@ public class InstallerPanel extends JPanel {
         int choice = JOptionPane.showConfirmDialog(this,
                 "Remove the standalone imagejai command and its private Python runtime?\n\n"
                         + "Saved chats and provider credentials will be kept.",
-                "Uninstall ImageJAI Console", JOptionPane.YES_NO_OPTION,
+                "Uninstall ImageJ-AI Console", JOptionPane.YES_NO_OPTION,
                 JOptionPane.WARNING_MESSAGE);
         if (choice != JOptionPane.YES_OPTION) return;
-        runConsoleTask("ImageJAI Console uninstall", new ConsoleTask() {
+        runConsoleTask("ImageJ-AI Console uninstall", new ConsoleTask() {
             @Override public void run(ConsoleBootstrap.LogSink log) throws Exception {
                 consoleBootstrap.uninstall(log);
             }
@@ -418,7 +418,7 @@ public class InstallerPanel extends JPanel {
                     });
                 }
             }
-        }, "ImageJAI console bootstrap");
+        }, "ImageJ-AI console bootstrap");
         worker.setDaemon(true);
         worker.start();
     }
@@ -447,7 +447,7 @@ public class InstallerPanel extends JPanel {
                     }
                 });
             }
-        }, "ImageJAI " + key + " status").start();
+        }, "ImageJ-AI " + key + " status").start();
     }
 
     private void runInstallCommand(String name,
@@ -517,7 +517,7 @@ public class InstallerPanel extends JPanel {
                     SwingUtilities.invokeLater(() -> log.append("Download failed: " + e.getMessage() + "\n"));
                 }
             }
-        }, "ImageJAI MiniLM download").start();
+        }, "ImageJ-AI MiniLM download").start();
     }
 
     private void handleClaudeGsdPrompt() {

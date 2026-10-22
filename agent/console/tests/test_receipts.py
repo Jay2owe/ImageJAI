@@ -276,7 +276,7 @@ def test_statement_is_written_under_ai_exports(tmp_path):
 
     assert target.parent.name == "AI_Exports"
     assert target.name == f"DataHandlingStatement_{tmp_path.name}_20250304.md"
-    assert "# ImageJAI — Data Handling Statement" in target.read_text(encoding="utf-8")
+    assert "# ImageJ-AI — Data Handling Statement" in target.read_text(encoding="utf-8")
 
 
 # ---------------------------------------------------------------------------

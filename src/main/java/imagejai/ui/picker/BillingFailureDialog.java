@@ -147,7 +147,7 @@ public class BillingFailureDialog extends JDialog {
                 + escape(this.errorBody) + "</b>.</p>"
                 + "<p>This usually means there is no payment method or "
                 + "credit on your " + escape(this.providerDisplay) + " account, "
-                + "or the API key is rate-limited or expired. ImageJAI did "
+                + "or the API key is rate-limited or expired. ImageJ-AI did "
                 + "not charge you and cannot top up your balance for you.</p>"
                 + "<p><b>Next steps</b><br>"
                 + "&middot; Add credit / a payment method on the provider's "

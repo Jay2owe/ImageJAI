@@ -70,7 +70,7 @@ public class DataHandlingStatementGeneratorTest {
         assertContains(text, "Pseudonymised calls: 1");
         assertContains(text, "Visual override grants: 1");
         assertContains(text, "Posture downshifts: 1");
-        assertContains(text, "ImageJAI version: 0.X.Y");
+        assertContains(text, "ImageJ-AI version: 0.X.Y");
     }
 
     @Test

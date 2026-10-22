@@ -10,7 +10,7 @@ import java.awt.Rectangle;
 import java.awt.Window;
 
 /**
- * Shared small-screen scroll behaviour for ImageJAI Swing surfaces.
+ * Shared small-screen scroll behaviour for ImageJ-AI Swing surfaces.
  */
 public final class UiScrollSupport {
     private static final int SCROLL_INCREMENT = 16;

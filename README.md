@@ -1,12 +1,12 @@
-# ImageJAI — AI Assistant for ImageJ/Fiji
+# ImageJ-AI — AI Assistant for ImageJ/Fiji
 
-ImageJAI is an ImageJ/Fiji plugin for describing image analysis in plain language. Use the assistant inside Fiji or its standalone console to inspect images, run analyses, interact with plugin dialogs and save reusable macros. Choose a cloud model, a supported agent subscription or a local model through Ollama.
+ImageJ-AI is an ImageJ/Fiji plugin for describing image analysis in plain language. Use the assistant inside Fiji or its standalone console to inspect images, run analyses, interact with plugin dialogs and save reusable macros. Choose a cloud model, a supported agent subscription or a local model through Ollama.
 
 Version **0.6.2** is available from the [ImageJ-AI update site](https://sites.imagej.net/ImageJ-AI/). Console setup installs Python privately when needed.
 
 ## Data Governance
 
-ImageJAI includes a per-folder Privacy Posture for labs using external agent CLIs. First use starts in Standard; supervisors can set sensitive folders to Pseudonymised or On-premises. Saved folder choices are retained. On-premises filters the agent list to local binaries and refuses cloud-hosted Ollama tags.
+ImageJ-AI includes a per-folder Privacy Posture for labs using external agent CLIs. First use starts in Standard; supervisors can set sensitive folders to Pseudonymised or On-premises. Saved folder choices are retained. On-premises filters the agent list to local binaries and refuses cloud-hosted Ollama tags.
 
 Pseudonymised mode masks supported identifiers in outbound responses and restricts GUI screenshots. On-premises mode restricts supported launch routes to local models. These controls and their limits are described in the data-governance guide; choose a model provider appropriate for the data you are working with.
 
@@ -45,7 +45,7 @@ The audit trail is written to `AI_Exports/imagejai_audit.csv`, and the launcher 
    the core and can stop Fiji starting.
 4. Open **Plugins > AI Assistant**.
 5. For the standalone console, open **Settings > Models & Agents**, find
-   **ImageJAI Console**, and click **Install**. Python and its packages are
+   **ImageJ-AI Console**, and click **Install**. Python and its packages are
    installed privately when needed; you do not need to install Python yourself.
 6. Launch the console, choose a model, and sign in to its provider or connect
    to a local model server.
@@ -59,7 +59,7 @@ is closed, restart it, and follow steps 4–6.
 ## Requirements
 
 - Fiji (ImageJ2) running Java 8 or newer
-- A model connection: a supported provider API key or agent subscription, or a local model server. Provider access and usage charges are separate from ImageJAI.
+- A model connection: a supported provider API key or agent subscription, or a local model server. Provider access and usage charges are separate from ImageJ-AI.
 - The Fiji panel runs from the plugin JAR. The optional standalone console
   downloads Python and its packages into a private user folder if needed.
 
@@ -80,7 +80,7 @@ is closed, restart it, and follow steps 4–6.
 "Export the results as CSV"
 ```
 
-## ImageJAI Console — the standalone terminal
+## ImageJ-AI Console — the standalone terminal
 
 Prefer a terminal to the Fiji panel? Run `imagejai` to open the standalone
 console. It connects to Fiji over TCP, shows streamed replies and tool activity,
@@ -88,7 +88,7 @@ and saves conversations and session macros. The console detects Fiji, lets you
 choose another installation and starts Fiji and its server when needed.
 
 Install it from Fiji: open **AI Assistant > Settings > Models & Agents**, find
-**ImageJAI Console**, and click **Install**. The plugin creates a private,
+**ImageJ-AI Console**, and click **Install**. The plugin creates a private,
 versioned Python environment, adds `imagejai` to the current user's PATH, and
 checks the command before making it active. Repair, update, launch, and
 uninstall are available from the same row. If Python 3.10–3.13 is already
@@ -203,7 +203,7 @@ echo '{"command": "get_progress"}' | nc localhost 7746
 ```
 
 <!-- BEGIN GENERATED COMMAND SUMMARY -->
-ImageJAI 0.6.2 exposes **71 TCP commands** (70 request/response plus 1 live stream). `agent/ij.py` provides convenience helpers for 54; the other 17 are explicitly available through `imagej_command({...})`. See the generated [`docs/COMMAND_API.md`](docs/COMMAND_API.md) or the canonical [`agent/command_manifest.json`](agent/command_manifest.json).
+ImageJ-AI 0.6.2 exposes **71 TCP commands** (70 request/response plus 1 live stream). `agent/ij.py` provides convenience helpers for 54; the other 17 are explicitly available through `imagej_command({...})`. See the generated [`docs/COMMAND_API.md`](docs/COMMAND_API.md) or the canonical [`agent/command_manifest.json`](agent/command_manifest.json).
 <!-- END GENERATED COMMAND SUMMARY -->
 
 The `run_script` command executes Groovy/Jython/JavaScript code directly inside Fiji's JVM — enabling access to any Java API, Swing component manipulation, and plugin internals that macros can't reach.
@@ -231,15 +231,15 @@ The `agent/` directory contains a complete AI agent toolkit for controlling Imag
 - **`recipes/`** — YAML analysis recipes (colocalization, cell counting, CTCF, 3D rendering, etc.)
 - **`references/`** — 60 expert reference documents covering microscopy, analysis methods, plugins, statistics, and neuroscience workflows
 
-## Citing ImageJAI
+## Citing ImageJ-AI
 
-If you use ImageJAI in published work, please cite it. Citation metadata is in [`CITATION.cff`](CITATION.cff) (use GitHub's "Cite this repository" button). A Zenodo DOI will be added here once the first tagged release is archived.
+If you use ImageJ-AI in published work, please cite it. Citation metadata is in [`CITATION.cff`](CITATION.cff) (use GitHub's "Cite this repository" button). A Zenodo DOI will be added here once the first tagged release is archived.
 
-When you use ImageJAI to invoke specific tools, also cite the underlying methods (StarDist, Cellpose, TrackMate, etc.) as you would when using them directly.
+When you use ImageJ-AI to invoke specific tools, also cite the underlying methods (StarDist, Cellpose, TrackMate, etc.) as you would when using them directly.
 
 ## License
 
-ImageJAI 0.6.2 is licensed under the **BSD 3-Clause License** (`BSD-3-Clause`).
+ImageJ-AI 0.6.2 is licensed under the **BSD 3-Clause License** (`BSD-3-Clause`).
 See [`LICENSE`](LICENSE) for the full terms. Third-party dependencies retain
 their own licences. Earlier versions retain the licence distributed with them.
 
@@ -249,6 +249,6 @@ Developed by Jamie Malcolm in the [Brancaccio Lab](https://www.ukdri.ac.uk/labs/
 
 This work was supported by the UK Dementia Research Institute, which receives its core funding from the UK Medical Research Council, the Alzheimer's Society, and Alzheimer's Research UK.
 
-Built on the [Fiji](https://fiji.sc/) / [ImageJ](https://imagej.net/) ecosystem and on third-party language-model providers (Google Gemini, OpenAI, Ollama). Users running ImageJAI with cloud LLM backends should be aware that image content and prompts are transmitted to the chosen provider; see the provider's privacy policy.
+Built on the [Fiji](https://fiji.sc/) / [ImageJ](https://imagej.net/) ecosystem and on third-party language-model providers (Google Gemini, OpenAI, Ollama). Users running ImageJ-AI with cloud LLM backends should be aware that image content and prompts are transmitted to the chosen provider; see the provider's privacy policy.
 
 Note: this plugin contains AI components that interact with third-party LLM services. Before institutional or commercial use, confirm your data-handling requirements with your local information-governance contact.

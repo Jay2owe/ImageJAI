@@ -1,6 +1,6 @@
-# ImageJAI — Third-party notice
+# ImageJ-AI — Third-party notice
 
-ImageJAI is distributed under the BSD 3-Clause License. Its release JAR
+ImageJ-AI is distributed under the BSD 3-Clause License. Its release JAR
 contains the following third-party software. Versions below are the versions
 embedded by `pom.xml`; source and license texts are available from the linked
 upstream projects.

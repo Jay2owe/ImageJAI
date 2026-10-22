@@ -1,4 +1,4 @@
-"""Command-line entry point for the ImageJAI Console."""
+"""Command-line entry point for the ImageJ-AI Console."""
 from __future__ import annotations
 
 import argparse
@@ -21,14 +21,14 @@ LOGIN_ALIASES = {
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="imagejai",
-        description="ImageJAI Console: one terminal for AI-assisted Fiji work.",
+        description="ImageJ-AI Console: one terminal for AI-assisted Fiji work.",
     )
-    parser.add_argument("--workspace", help="path to the ImageJAI agent workspace")
-    parser.add_argument("--host", default=None, help="ImageJAI TCP host (default localhost)")
-    parser.add_argument("--port", type=int, default=None, help="ImageJAI TCP port (default 7746)")
+    parser.add_argument("--workspace", help="path to the ImageJ-AI agent workspace")
+    parser.add_argument("--host", default=None, help="ImageJ-AI TCP host (default localhost)")
+    parser.add_argument("--port", type=int, default=None, help="ImageJ-AI TCP port (default 7746)")
     parser.add_argument("--fiji", default=None,
                         help="Fiji installation folder or launcher (saved for later runs)")
-    parser.add_argument("--session", default=None, help="open a saved ImageJAI session by ID")
+    parser.add_argument("--session", default=None, help="open a saved ImageJ-AI session by ID")
     parser.add_argument(
         "-m", "--model", default=None,
         help="model to use, e.g. --model claude-opus-4-7 (or the short form "
@@ -273,7 +273,7 @@ def main(argv: list[str] | None = None) -> int:
     except ImportError:
         print(
             "[imagejai] console dependencies are missing. Reinstall with:\n"
-            "    python -m pip install -e <ImageJAI repository>",
+            "    python -m pip install -e <ImageJ-AI repository>",
             file=sys.stderr,
         )
         return 2

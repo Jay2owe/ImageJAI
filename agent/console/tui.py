@@ -1,9 +1,9 @@
-"""ImageJAI Console — the TUI.
+"""ImageJ-AI Console — the TUI.
 
 A Prime-Agent-style terminal workspace:
 
     ┌─────────────────────────────────────────────────────────────┐
-    │ ImageJAI Console        anthropic / claude-opus…   Fiji ●   │
+    │ ImageJ-AI Console        anthropic / claude-opus…   Fiji ●   │
     ├───────────┬─────────────────────────────────┬───────────────┤
     │ SESSIONS  │  chat log (markdown-ish)        │ FIJI STATE    │
     │  · list   │                                 │  active image │
@@ -334,7 +334,7 @@ class LoginScreen(ModalScreen[dict]):
 
     def compose(self) -> ComposeResult:
         with VerticalScroll(id="login-box"):
-            yield Label("Login to ImageJAI Console", id="login-title")
+            yield Label("Login to ImageJ-AI Console", id="login-title")
             yield Label("Provider:")
             yield ListView(id="provider-list")
             yield Horizontal(id="key-row", classes="hidden")
@@ -650,7 +650,7 @@ class HelpScreen(ModalScreen[None]):
     def compose(self) -> ComposeResult:
         with VerticalScroll(id="help-box"):
             yield Static(
-                "[b]ImageJAI Console[/b] — keys\n\n"
+                "[b]ImageJ-AI Console[/b] — keys\n\n"
                 "  ctrl+l  login / change provider+model\n"
                 "  ctrl+p  choose model and reasoning effort\n"
                 "  ctrl+n  new session\n"
@@ -675,7 +675,7 @@ class HelpScreen(ModalScreen[None]):
                 "  stream replies token-by-token into the live panel above\n"
                 "  the input. Click tool summaries for full returns and capture previews.\n\n"
                 "[b]Fiji connection[/b]\n"
-                "  The console opens Fiji's ImageJAI TCP server on startup by default.\n"
+                "  The console opens Fiji's ImageJ-AI TCP server on startup by default.\n"
                 "  Use /settings to change automatic startup.\n"
                 "  Use /fiji to choose or change the Fiji installation.\n"
                 "  Events can be filtered by type, time, and search text."
@@ -693,7 +693,7 @@ class HelpScreen(ModalScreen[None]):
 
 
 class ConsoleApp(App[None]):
-    TITLE = f"ImageJAI Console v{__version__}"
+    TITLE = f"ImageJ-AI Console v{__version__}"
     CSS = """
     #topbar { height: 1; background: $surface; }
     #topbar Button.side-toggle {
@@ -882,7 +882,7 @@ class ConsoleApp(App[None]):
     def compose(self) -> ComposeResult:
         yield Horizontal(
             Button("◀ Sessions", id="toggle-left", classes="side-toggle"),
-            Static("ImageJAI Console", id="topbar-label"),
+            Static("ImageJ-AI Console", id="topbar-label"),
             Static("no provider — press ctrl+l to log in", id="topbar-model"),
             Static("", id="topbar-posture"),
             Static("", id="topbar-egress"),
@@ -4892,7 +4892,7 @@ class ConsoleApp(App[None]):
             self._log(f"[red]export failed: {rich_escape(str(exc))}[/red]")
             return
         parts = [
-            f"# ImageJAI Console — {self.session.title}",
+            f"# ImageJ-AI Console — {self.session.title}",
             "",
             f"- provider: {self.config.provider} / {self.config.model}",
             f"- exported: {time.strftime('%Y-%m-%d %H:%M:%S')}",

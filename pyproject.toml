@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "imagejai-console"
 version = "0.5.0"
-description = "Standalone terminal console for the ImageJAI Fiji plugin"
+description = "Standalone terminal console for the ImageJ-AI Fiji plugin"
 readme = "docs/console/README.md"
 requires-python = ">=3.10"
 dependencies = [

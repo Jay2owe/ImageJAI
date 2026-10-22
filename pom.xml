@@ -16,7 +16,7 @@
     <version>0.6.2</version>
     <packaging>jar</packaging>
 
-    <name>ImageJ AI Assistant</name>
+    <name>ImageJ-AI</name>
     <description>AI-powered assistant for ImageJ/Fiji. Natural language control of image analysis.</description>
     <url>https://github.com/Jay2owe/ImageJAI</url>
     <inceptionYear>2026</inceptionYear>

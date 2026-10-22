@@ -51,7 +51,7 @@ public class WelcomePanel extends JPanel {
         content.setOpaque(false);
         content.setLayout(new BoxLayout(content, BoxLayout.Y_AXIS));
 
-        JLabel title = new JLabel("✦  ImageJAI");
+        JLabel title = new JLabel("✦  ImageJ-AI");
         title.setForeground(ACCENT);
         title.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 22));
         title.setAlignmentX(Component.CENTER_ALIGNMENT);

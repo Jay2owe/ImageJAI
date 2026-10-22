@@ -114,7 +114,7 @@ public class PureApiKeyWizard implements InstallerWizard {
         c.gridx = 0; c.gridy = 1; c.gridwidth = 3;
         JLabel envHint = new JLabel(
                 "<html><i>Saved as " + envVarName
-                + " in the protected ImageJAI credential store. "
+                + " in the protected ImageJ-AI credential store. "
                 + "Loaded by the LiteLLM proxy at startup.</i></html>");
         envHint.setFont(envHint.getFont().deriveFont(11f));
         body.add(envHint, c);

@@ -31,7 +31,7 @@ MAX_TOOL_RESULT_CHARS = 4000
 MAX_EVIDENCE_RESULT_CHARS = 1_000_000
 
 FALLBACK_SYSTEM_PROMPT = (
-    "You are ImageJAI, an AI assistant embedded in a scientist's ImageJ/Fiji "
+    "You are ImageJ-AI, an AI assistant embedded in a scientist's ImageJ/Fiji "
     "session. You control Fiji through tools over a TCP command server. "
     "Prefer the provided Fiji tools for anything image-related. Run macros "
     "with run_macro, inspect state with state tools, and check results with "
@@ -475,7 +475,7 @@ SESSION EVIDENCE
                         request = parse_action(text)
                     except ActionError as exc:
                         self.messages.append({"role": "user", "content":
-                                              f"ImageJAI action rejected without execution: {exc}. Send a corrected action message."})
+                                              f"ImageJ-AI action rejected without execution: {exc}. Send a corrected action message."})
                         continue
                     if request is not None:
                         corrections = inject_steering(self, cb)

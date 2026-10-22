@@ -28,7 +28,7 @@ public class PaidWithCardWizard extends PureApiKeyWizard {
     protected String headerSubtext() {
         return "<font color='#a06000'>Note:</font> "
                 + displayName + " requires an active billing balance or "
-                + "subscription. ImageJAI does not charge you — the provider "
+                + "subscription. ImageJ-AI does not charge you — the provider "
                 + "does, per token, after this key is configured.<br>"
                 + "Paste your API key. Stored locally — never uploaded.";
     }

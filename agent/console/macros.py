@@ -94,7 +94,7 @@ class MacroSource:
     TITLES = {
         USER: "My Macros",
         SESSION: "Session Macros",
-        SAVED: "Saved ImageJAI Macros",
+        SAVED: "Saved ImageJ-AI Macros",
     }
     TCP_SOURCES = {
         USER: "rail:my-macros",
@@ -359,7 +359,7 @@ def _sort_by_detail(items: list[MacroItem]) -> list[MacroItem]:
 def list_user_macros(
     imagej_root: str | Path | None, saved_dir: str | Path | None = None
 ) -> list[MacroItem]:
-    """``.ijm`` files under the ImageJ root, skipping ImageJAI's own folder."""
+    """``.ijm`` files under the ImageJ root, skipping ImageJ-AI's own folder."""
     if not imagej_root:
         return []
     root = Path(imagej_root)
@@ -466,7 +466,7 @@ def macro_popup_model(
 def macro_context_menu(item: MacroItem) -> list[dict[str, str]]:
     """Right-click actions on a macro row (S2.9, LeftRail.java:701).
 
-    Session entries have no file, so the second action opens the ImageJAI
+    Session entries have no file, so the second action opens the ImageJ-AI
     macros folder instead of a containing folder.
     """
     folder_label = "Open macros folder" if item.path is None else "Open containing folder"

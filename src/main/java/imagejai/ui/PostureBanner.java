@@ -142,7 +142,7 @@ public final class PostureBanner implements PostureController.Presenter {
                 root.add(title("Posture downshifted: "
                         + from.label() + " to " + to.label()), BorderLayout.NORTH);
                 JLabel message = new JLabel("<html>Folder: " + escape(display(folder))
-                        + "<br>ImageJAI is now using the stricter "
+                        + "<br>ImageJ-AI is now using the stricter "
                         + escape(to.label()) + " Privacy Posture for this session.</html>");
                 message.setBorder(BorderFactory.createEmptyBorder(6, 0, 6, 0));
                 message.setForeground(root.getForeground());

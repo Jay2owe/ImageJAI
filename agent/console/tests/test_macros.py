@@ -19,7 +19,7 @@ from agent.console import macros
 
 @pytest.fixture()
 def imagej_root(tmp_path):
-    """A miniature Fiji tree: user macros plus an ImageJAI saved folder."""
+    """A miniature Fiji tree: user macros plus an ImageJ-AI saved folder."""
     root = tmp_path / "Fiji.app"
     (root / "macros" / "tools").mkdir(parents=True)
     (root / "macros" / "count.ijm").write_text("// count cells\n", encoding="utf-8")
@@ -138,7 +138,7 @@ def test_popup_model_groups_use_the_java_captions(imagej_root, tmp_path):
     items = macros.list_all_macros(journal, imagej_root, home=tmp_path)
     model = macros.macro_popup_model(items, grouped=True)
     titles = [group["title"] for group in model["groups"]]
-    assert titles == ["Session Macros", "Saved ImageJAI Macros", "My Macros"]
+    assert titles == ["Session Macros", "Saved ImageJ-AI Macros", "My Macros"]
     assert model["groups"][1]["separator_before"] is True
 
 

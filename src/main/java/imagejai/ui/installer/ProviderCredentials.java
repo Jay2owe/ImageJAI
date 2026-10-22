@@ -195,7 +195,7 @@ public final class ProviderCredentials {
             return;
         }
         StringBuilder body = new StringBuilder();
-        body.append("# ImageJAI credentials for ").append(providerKey).append('\n');
+        body.append("# ImageJ-AI credentials for ").append(providerKey).append('\n');
         body.append("# Loaded by agent/providers/proxy.py before LiteLLM starts.\n");
         for (Map.Entry<String, String> entry : entries.entrySet()) {
             String key = entry.getKey();

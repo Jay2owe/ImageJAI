@@ -1,6 +1,6 @@
-# Privacy controls in ImageJAI
+# Privacy controls in ImageJ-AI
 
-ImageJAI shows a privacy choice for each working folder. New folders use
+ImageJ-AI shows a privacy choice for each working folder. New folders use
 **Standard**. Saved folder choices are retained, and the assistant and console
 show the active choice.
 
@@ -42,10 +42,10 @@ under `AI_Exports/` describing its configured data flow and controls.
 
 ## Limits
 
-These controls cover ImageJAI's supported launch routes and responses. They
+These controls cover ImageJ-AI's supported launch routes and responses. They
 do not anonymise the original images or govern every action of an external
 agent. Text pasted into a chat, files read directly by another program and
-tools outside ImageJAI may expose data independently. Pseudonymised image
+tools outside ImageJ-AI may expose data independently. Pseudonymised image
 pixels can still contain identifying content.
 
 Provider access is configured separately. Cloud providers receive the content

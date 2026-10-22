@@ -189,7 +189,7 @@ public class BrowserAuthWizard implements InstallerWizard {
         }
         sb.append("2. Sign in and copy the token shown.\n");
         sb.append("3. Paste it below — saved locally as ").append(envVarName)
-                .append(" in the protected ImageJAI credential store.\n");
+                .append(" in the protected ImageJ-AI credential store.\n");
         return sb.toString();
     }
 

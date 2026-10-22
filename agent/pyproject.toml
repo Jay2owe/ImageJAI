@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "imagej-use-auto"
 version = "0.1.0"
-description = "Persistent authenticated stdin runner for ImageJAI"
+description = "Persistent authenticated stdin runner for ImageJ-AI"
 requires-python = ">=3.10,<3.14"
 dependencies = []
 

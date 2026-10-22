@@ -38,7 +38,7 @@ import java.util.Set;
 import java.util.concurrent.TimeUnit;
 
 /**
- * Installs the standalone ImageJAI Console from the runtime bundled in the
+ * Installs the standalone ImageJ-AI Console from the runtime bundled in the
  * Fiji plugin. The environment is versioned and private; the global launcher
  * is switched only after a real {@code imagejai status} verification succeeds.
  */
@@ -127,7 +127,7 @@ public final class ConsoleBootstrap {
         }
 
         public String describe() {
-            return "Install ImageJAI Console " + version + "?\n\n"
+            return "Install ImageJ-AI Console " + version + "?\n\n"
                     + "This will:\n"
                     + "- use a suitable installed Python, or download a private Python 3.12\n"
                     + "- create an isolated Python environment in\n  " + installRoot + "\n"
@@ -246,7 +246,7 @@ public final class ConsoleBootstrap {
 
     private InstallResult install(boolean repair, LogSink sink) throws Exception {
         LogSink log = sink == null ? line -> { } : sink;
-        log.line((repair ? "Repairing" : "Installing") + " ImageJAI Console " + version);
+        log.line((repair ? "Repairing" : "Installing") + " ImageJ-AI Console " + version);
 
         String workspace = workspaceInstaller.ensureInstalled();
         if (workspace == null) {
@@ -338,7 +338,7 @@ public final class ConsoleBootstrap {
         }
         if (saved != null && saved.pathAdded) {
             pathRegistrar.remove(binDir);
-            log.line("Removed the ImageJAI command folder from the user PATH.");
+            log.line("Removed the ImageJ-AI command folder from the user PATH.");
         }
         deleteTree(consoleRoot);
         log.line("Removed the standalone console. Fiji credentials and chats were kept.");
@@ -347,11 +347,11 @@ public final class ConsoleBootstrap {
     public void launch() throws IOException {
         Inspection inspection = inspect();
         if (inspection.state != State.READY) {
-            throw new IOException("ImageJAI Console is not ready: " + inspection.message);
+            throw new IOException("ImageJ-AI Console is not ready: " + inspection.message);
         }
         Path launcher = launcherPath();
         if (windows) {
-            String command = "start \"ImageJAI Console\" \"" + launcher + "\"";
+            String command = "start \"ImageJ-AI Console\" \"" + launcher + "\"";
             new ProcessBuilder("cmd.exe", "/d", "/c", command).start();
             return;
         }
@@ -610,7 +610,7 @@ public final class ConsoleBootstrap {
                 } catch (IOException ignored) {
                     // Process exit or forced timeout closes the stream.
                 }
-            }, "ImageJAI console installer output");
+            }, "ImageJ-AI console installer output");
             pump.setDaemon(true);
             pump.start();
             boolean done = process.waitFor(timeoutMillis, TimeUnit.MILLISECONDS);

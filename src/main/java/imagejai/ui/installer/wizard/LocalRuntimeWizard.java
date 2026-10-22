@@ -42,7 +42,7 @@ import java.util.Map;
  *
  * <p>Local-flow saves the daemon URL after a {@code GET /api/tags} probe with
  * a 2-second timeout (Phase E risk: "Ollama daemon URL trust"). Cloud-flow is
- * informational: ImageJAI neither receives nor stores the Ollama sign-in
+ * informational: ImageJ-AI neither receives nor stores the Ollama sign-in
  * token because there is no authenticated candidate-token verification API.
  */
 public class LocalRuntimeWizard implements InstallerWizard {
@@ -122,7 +122,7 @@ public class LocalRuntimeWizard implements InstallerWizard {
 
     static String cloudSignInInstructions() {
         return "Run <code>ollama signin</code> in a terminal. Sign-in is managed "
-                + "by Ollama; ImageJAI does not receive, verify, or store the cloud token.";
+                + "by Ollama; ImageJ-AI does not receive, verify, or store the cloud token.";
     }
 
     private final String providerKey;
@@ -259,7 +259,7 @@ public class LocalRuntimeWizard implements InstallerWizard {
         }
 
         final JLabel statusLine = new JLabel(cloudFlow
-                ? "No Ollama Cloud credential will be saved by ImageJAI." : " ");
+                ? "No Ollama Cloud credential will be saved by ImageJ-AI." : " ");
         statusLine.setFont(statusLine.getFont().deriveFont(11f));
         c.gridx = 0; c.gridy = 1; c.gridwidth = 2; c.weightx = 1.0;
         body.add(statusLine, c);

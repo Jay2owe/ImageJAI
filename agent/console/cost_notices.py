@@ -31,7 +31,7 @@ def cost_variant(provider, model, entry=None):
 def notice_text(provider, model, variant, entry=None):
     label = f"{provider} / {model}"
     if variant == "subscription":
-        return f"{label} uses the provider's subscription or account allowance. ImageJAI cannot see your remaining allowance or guarantee that overage is disabled."
+        return f"{label} uses the provider's subscription or account allowance. ImageJ-AI cannot see your remaining allowance or guarantee that overage is disabled."
     if variant == "unverified":
         return f"Pricing and capabilities for {label} are unverified. This program/model may charge through its own account. Check that account before a long run."
     prices = ""

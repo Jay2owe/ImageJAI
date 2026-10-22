@@ -269,7 +269,7 @@ def test_console_chats_sorted_and_filtered():
     assert [row["id"] for row in items] == ["bbb", "aaa"]
     assert items[0]["label"] == "Second  [groq]"
     assert items[1]["title"] == "New session"
-    assert items[0]["tooltip"] == "Resume ImageJAI Console session bbb"
+    assert items[0]["tooltip"] == "Resume ImageJ-AI Console session bbb"
 
 
 def test_console_chats_empty_state():

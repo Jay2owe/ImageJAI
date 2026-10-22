@@ -628,7 +628,7 @@ def console_chats_popup(
                 "title": title,
                 "provider": provider,
                 "label": f"{title}  [{provider}]" if provider else title,
-                "tooltip": f"Resume ImageJAI Console session {session_id}",
+                "tooltip": f"Resume ImageJ-AI Console session {session_id}",
                 "updated": updated,
             }
         )
@@ -683,7 +683,7 @@ def save_recipe_prompt(recipes_dir: str | Path) -> str:
     """The fixed prompt the rail injects (LeftRail.java:942, verbatim)."""
     target = str(Path(recipes_dir).resolve())
     return (
-        "Save this session as an ImageJAI recipe. "
+        "Save this session as an ImageJ-AI recipe. "
         "Start the /save-recipe flow if your agent supports it. "
         "Use the same YAML schema as the bundled recipes in `recipes/`, "
         f"but save the approved recipe in `{target}` "

@@ -173,20 +173,20 @@ public class FirstUseDialog extends JDialog {
             return "<html><div style='width:460px'>"
                     + "<p>" + escape(name) + " (" + escape(provider) + ") requires an active "
                     + escape(provider) + " subscription, charged by the provider directly.</p>"
-                    + "<p>ImageJAI does not handle the subscription &mdash; you sign up on the "
+                    + "<p>ImageJ-AI does not handle the subscription &mdash; you sign up on the "
                     + "provider's site. Without an active subscription this request will simply "
-                    + "fail; you will not be charged anything through ImageJAI.</p>"
+                    + "fail; you will not be charged anything through ImageJ-AI.</p>"
                     + "</div></html>";
         }
         if (variant == Variant.UNCURATED) {
             return "<html><div style='width:460px'>"
                     + "<p>" + escape(name) + " was auto-detected from " + escape(provider)
-                    + ". ImageJAI has not verified its pricing, tool-call reliability, "
+                    + ". ImageJ-AI has not verified its pricing, tool-call reliability, "
                     + "or vision support.</p>"
                     + "<p><b>What this means</b><br>"
                     + "&middot; It may charge you (check the provider's pricing page).<br>"
                     + "&middot; It may produce malformed tool calls and break your "
-                    + "analysis loop. ImageJAI will retry, but you may need to switch "
+                    + "analysis loop. ImageJ-AI will retry, but you may need to switch "
                     + "to a curated model.</p>"
                     + "</div></html>";
         }
@@ -197,11 +197,11 @@ public class FirstUseDialog extends JDialog {
                 + "<p><b>Pricing</b><br>"
                 + "Charged per million input/output tokens; see the provider's "
                 + "pricing page for current rates.</p>"
-                + "<p>A typical ImageJAI session runs $0.05 &ndash; $0.40, but a long "
+                + "<p>A typical ImageJ-AI session runs $0.05 &ndash; $0.40, but a long "
                 + "batch with vision can go higher.</p>"
                 + "<p>You will only be charged if you have already added credit or a "
                 + "card to your " + escape(provider) + " account. If not, the request "
-                + "will fail and ImageJAI will tell you what to do.</p>"
+                + "will fail and ImageJ-AI will tell you what to do.</p>"
                 + "</div></html>";
     }
 

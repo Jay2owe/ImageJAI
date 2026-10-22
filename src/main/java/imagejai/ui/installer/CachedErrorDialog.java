@@ -66,7 +66,7 @@ public class CachedErrorDialog {
 
         JLabel header = new JLabel("<html><b>" + providerDisplayName
                 + " is not responding.</b><br>"
-                + "ImageJAI cached the most recent error from this provider.</html>");
+                + "ImageJ-AI cached the most recent error from this provider.</html>");
         content.add(header, BorderLayout.NORTH);
 
         final JTextArea body = new JTextArea(lastError, 6, 56);

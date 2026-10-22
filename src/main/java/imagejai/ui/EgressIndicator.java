@@ -28,7 +28,7 @@ public final class EgressIndicator extends JComponent implements OutboundEvent.L
         setPreferredSize(new Dimension(8, 8));
         setMinimumSize(new Dimension(8, 8));
         setMaximumSize(new Dimension(8, 8));
-        setToolTipText("<html>Egress indicator. Lights when ImageJAI sends bytes to the agent process."
+        setToolTipText("<html>Egress indicator. Lights when ImageJ-AI sends bytes to the agent process."
                 + "<br>(In On-premises mode the bytes go to a local process, not over the network.)</html>");
         subscription = OutboundEvent.subscribe(this);
     }

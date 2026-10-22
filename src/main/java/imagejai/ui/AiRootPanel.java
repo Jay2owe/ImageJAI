@@ -152,7 +152,7 @@ public class AiRootPanel extends JPanel implements ChatSurface {
                 openAgentPicker();
             }
         });
-        cards.add(UiScrollSupport.wrap(welcomePanel, "ImageJAI welcome"),
+        cards.add(UiScrollSupport.wrap(welcomePanel, "ImageJ-AI welcome"),
                 CARD_WELCOME);
         pseudonymisationToast = new PseudonymisationToast();
         promptToastSubscription = OutboundPromptScrubber.getInstance()
@@ -173,7 +173,7 @@ public class AiRootPanel extends JPanel implements ChatSurface {
         top.setOpaque(false);
         top.add(UiScrollSupport.wrap(
                 createHeader(),
-                "ImageJAI controls",
+                "ImageJ-AI controls",
                 JScrollPane.VERTICAL_SCROLLBAR_NEVER,
                 JScrollPane.HORIZONTAL_SCROLLBAR_AS_NEEDED), BorderLayout.NORTH);
         tierChangeBanner = new TierChangeBanner();
