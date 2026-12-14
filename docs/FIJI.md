@@ -2,7 +2,7 @@
 
 Turn an image-processing request into repeatable steps.
 
-[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation)
+[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation) | [Numerical results and CSV](Analysis.md)
 
 ## Install
 
@@ -30,7 +30,19 @@ Inspect the changed image and any Results table separately. Save a copy as TIFF 
 
 Open Fiji's Blobs sample. Ask 'Apply a Gaussian blur with sigma 3'. Compare the softened edges against an untouched copy and inspect the recorded blur setting.
 
+### Example output
+
+The word `practice` is the returned string. Time varies across runs. This tests local execution only. A macro that writes to Results can also populate the captured table.
+
+| Output | Milliseconds |
+| --- | --- |
+| practice | 41 |
+
+[Reproduce this table with the practice script](Analysis.md#worked-example).
+
 ## Automation
+
+[Run a self-contained Groovy example and export measurements](Analysis.md).
 
 Ask the assistant to save the successful steps as a macro. Review the commands and replay them on a fresh sample in the Fiji macro editor. There is no documented single macro call for reproducing a conversation. See the [assistant guide](USER_GUIDE.md).
 

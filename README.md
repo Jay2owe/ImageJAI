@@ -1,6 +1,6 @@
 # ImageJ-AI — AI Assistant for ImageJ/Fiji
 
-[**Fiji guide**](docs/FIJI.md) - Turn an image-processing request into repeatable steps. [Read results](docs/FIJI.md#read-and-save-results) | [Automation](docs/FIJI.md#automation)
+[**Fiji guide**](docs/FIJI.md) - Turn an image-processing request into repeatable steps. [Read results](docs/FIJI.md#read-and-save-results) | [Automation](docs/FIJI.md#automation) | [Numerical results and CSV](docs/Analysis.md)
 
 ImageJ-AI is an ImageJ/Fiji plugin for describing image analysis in plain language. Use the assistant inside Fiji or its standalone console to inspect images, run analyses, interact with plugin dialogs and save reusable macros. Choose a cloud model, a supported agent subscription or a local model through Ollama.
 
